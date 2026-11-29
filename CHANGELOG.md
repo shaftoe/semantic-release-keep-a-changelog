@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.4] - 2026-11-29
+
+### Changed
+
+- **deps-dev**: bump
+- **deps-dev**: update dependency markdownlint to ^0.42.1 (#85)
+- **deps-dev**: update pnpm to v12.21.0 (#91)
+- **deps-dev**: update pnpm to v12.23.0 (#97)
+- **deps-dev**: update vitest monorepo to ^5.1.1 (#84)
+
+### Fixed
+
+- **deps**: update dependency semantic-release to v26 (#94)
+
 ## [0.6.3] - 2026-11-17
 
 ### Changed
@@ -269,7 +283,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - first release
 
-[unreleased]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.3...HEAD
+[unreleased]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.4...HEAD
+[0.6.4]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.3...v0.6.4
 [0.6.3]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.2...v0.6.3
 [0.6.2]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.0...v0.6.1
