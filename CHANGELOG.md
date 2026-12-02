@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.5] - 2026-12-02
+
+### Fixed
+
+- **deps**: update dependency temporal-polyfill to ^1.0.9 (#98)
+
 ## [0.6.4] - 2026-11-29
 
 ### Changed
@@ -283,7 +289,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - first release
 
-[unreleased]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.4...HEAD
+[unreleased]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.5...HEAD
+[0.6.5]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.4...v0.6.5
 [0.6.4]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.3...v0.6.4
 [0.6.3]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.2...v0.6.3
 [0.6.2]: https://github.com/shaftoe/semantic-release-keep-a-changelog/compare/v0.6.1...v0.6.2
