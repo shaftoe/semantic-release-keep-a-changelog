@@ -36,7 +36,7 @@
 	"publishConfig": {
 		"access": "public"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.29.0",
 	"engines": {
 		"pnpm": ">=12.26.0"
 	},
@@ -48,23 +48,23 @@
 		"@semantic-release/error": "^4.0.0",
 		"conventional-changelog-writer": "^9.3.0",
 		"conventional-commits-filter": "^6.0.1",
-		"conventional-commits-parser": "^7.1.4",
+		"conventional-commits-parser": "^7.1.5",
 		"get-stream": "9.0.1",
 		"into-stream": "^9.1.0",
 		"temporal-polyfill": "^1.0.9"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.10",
-		"@semantic-release/commit-analyzer": "13.0.1",
-		"@semantic-release/exec": "7.1.0",
-		"@semantic-release/git": "^11.0.1",
-		"@semantic-release/github": "^12.0.11",
-		"@semantic-release/npm": "^13.2.0",
-		"@types/node": "^26.6.11",
+		"@biomejs/biome": "^2.6.11",
+		"@semantic-release/commit-analyzer": "14.0.0",
+		"@semantic-release/exec": "8.0.0",
+		"@semantic-release/git": "^12.0.0",
+		"@semantic-release/github": "^13.0.0",
+		"@semantic-release/npm": "^14.0.0",
+		"@types/node": "^26.6.12",
 		"@vitest/coverage-v8": "^5.1.2",
 		"markdownlint": "^0.42.2",
-		"semantic-release": "^26.0.1",
-		"tsx": "^4.23.15",
+		"semantic-release": "^26.0.2",
+		"tsx": "^4.23.16",
 		"typescript": "^7.0.2",
 		"vitest": "^5.1.2"
 	},
